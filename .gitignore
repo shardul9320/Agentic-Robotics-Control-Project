@@ -1,0 +1,24 @@
+# .gitignore
+
+# Python virtual environment folder
+venv/
+
+# Environment variables (contains API key)
+.env
+
+# Python compiled files
+__pycache__/
+*.pyc
+
+# CoppeliaSim API files (they are part of the CoppeliaSim installation)
+agent_core/sim.py
+agent_core/simConst.py
+agent_core/remoteApi.py
+agent_core/zmqRemoteApi/
+agent_core/src/
+
+# Matplotlib plot output
+robot_shape.png
+
+# VS Code settings
+.vscode/

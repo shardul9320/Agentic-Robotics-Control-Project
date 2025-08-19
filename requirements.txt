@@ -1,0 +1,9 @@
+# requirements.txt
+flask
+python-dotenv
+google-generativeai
+langchain-google-genai
+pyzmq
+langchain
+cbor2
+matplotlib
