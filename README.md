@@ -47,7 +47,7 @@ Clone the repository:
 
 Bash
 
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/shardul9320/Agentic-Robotics-Control-Project
 cd your-repo-name
 Create and activate a virtual environment:
 
